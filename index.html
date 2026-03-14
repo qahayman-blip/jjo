@@ -1,0 +1,345 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>جسور الشراكة · المجمع السادس · أولياء الأمور والتطوير المهني</title>
+  <!-- Font Awesome 6 (مجاني) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <!-- خطوط عربية عصرية: كايرو / روبيك -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;800&family=Rubik:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    body {
+      background: #0d101a;
+      font-family: 'Cairo', 'Rubik', sans-serif;
+      color: #eef3fc;
+      line-height: 1.7;
+      padding: 1.5rem;
+    }
+    .platform {
+      max-width: 1300px;
+      margin: 0 auto;
+      background: #1b212f;
+      border-radius: 3rem;
+      box-shadow: 0 30px 60px rgba(0, 0, 0, 0.8), 0 0 0 1px #755faa inset;
+      padding: 2rem 2rem;
+    }
+
+    /* هيدر أرجواني داكن */
+    .purple-header {
+      background: linear-gradient(135deg, #372b5a, #231e3c);
+      margin: -0.5rem -0.5rem 2rem -0.5rem;
+      padding: 2.5rem 2.8rem;
+      border-radius: 2.5rem;
+      border: 1px solid #9b84d4;
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 15px 25px #0f0c1c;
+    }
+    .purple-header h1 {
+      font-size: clamp(2rem, 5vw, 3rem);
+      font-weight: 800;
+      color: #f4ebff;
+    }
+    .purple-header h1 span {
+      background: #ccadff;
+      color: #242043;
+      padding: 0.2rem 1.2rem;
+      border-radius: 50px;
+      font-size: 1.4rem;
+      margin-right: 1.3rem;
+      display: inline-block;
+    }
+    .chip {
+      background: #5b4b84;
+      border: 1px solid #b49df2;
+      border-radius: 60px;
+      padding: 0.6rem 2rem;
+      font-size: 1.2rem;
+      font-weight: 600;
+    }
+
+    .section-title {
+      font-size: 2rem;
+      font-weight: 700;
+      margin: 2.5rem 0 1.8rem;
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      border-right: 8px solid #bc91ff;
+      padding-right: 1.5rem;
+    }
+    .section-title i {
+      background: #5b4790;
+      padding: 0.7rem;
+      border-radius: 20px;
+    }
+
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.8rem;
+      margin: 2rem 0;
+    }
+
+    .card {
+      background: #262e42;
+      border: 1px solid #715ea5;
+      border-radius: 2rem;
+      padding: 1.8rem 2rem;
+      transition: 0.2s;
+    }
+    .card:hover {
+      border-color: #b18cf0;
+      background: #2f3857;
+    }
+
+    .study-block {
+      background: #1f263f;
+      border-radius: 2rem;
+      padding: 2rem 2rem;
+      margin: 2.5rem 0;
+      border-right: 12px solid #daaaff;
+    }
+    .study-block h4 {
+      color: #eaceff;
+      font-size: 1.8rem;
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .activity-block {
+      background: #2f274b;
+      border-radius: 2rem;
+      padding: 2rem;
+      margin: 2.2rem 0;
+      border: 2px dotted #b38ef0;
+      position: relative;
+    }
+    .activity-block::before {
+      content: "\f0eb";
+      font-family: "Font Awesome 6 Free";
+      font-weight: 900;
+      position: absolute;
+      top: -15px;
+      right: 30px;
+      background: #b38ef0;
+      color: #1c1535;
+      padding: 0.3rem 1.5rem;
+      border-radius: 60px;
+      font-size: 1.5rem;
+    }
+
+    .insight-box {
+      background: #232a44;
+      border-radius: 1.5rem;
+      padding: 1rem 2rem;
+      border: 1px solid #7b67b2;
+      margin: 1.5rem 0;
+    }
+
+    hr {
+      border: none;
+      height: 2px;
+      background: linear-gradient(90deg, #5b448a, #bf9eff, #5b448a);
+      margin: 3.5rem 0;
+    }
+
+    .mini-table {
+      background: #2a314e;
+      border-radius: 1.5rem;
+      padding: 1rem;
+      overflow-x: auto;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      color: #e2d5ff;
+    }
+    th {
+      background: #544584;
+      color: white;
+      padding: 0.7rem;
+    }
+    td {
+      border: 1px solid #7b68b5;
+      padding: 0.7rem;
+    }
+
+    .footer-note {
+      background: #292350;
+      border-radius: 2rem;
+      padding: 2rem;
+      margin-top: 3rem;
+      text-align: center;
+      border: 1px solid #8e79cd;
+      color: #dfd1ff;
+    }
+
+    @media (max-width: 600px) {
+      .platform { padding: 1.2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<div class="platform">
+
+  <!-- هيدر أرجواني بدون أي ذكر للأونروا -->
+  <div class="purple-header">
+    <div>
+      <h1>منتدى الأسرة والمدرسة <span>المجمع السادس</span></h1>
+      <p style="color: #dacbff; font-size: 1.3rem;"><i class="fas fa-handshake"></i>  تفعيل دور أولياء الأمور · التطوير المهني · آفاق القرن ٢١</p>
+    </div>
+    <div class="chip">
+      <i class="fas fa-chalkboard-user"></i> وحدات ٢١–٢٤
+    </div>
+  </div>
+
+  <!-- مدخل المجمع (صياغة جديدة) -->
+  <div style="background: #20263f; border-radius: 2rem; padding: 1.5rem 2rem; margin-bottom: 2rem;">
+    <p><i class="fas fa-quote-right" style="color: #c9aaff; margin-left: 0.8rem;"></i> 
+    المجمع الختامي يضع الأسرة في قلب العملية التربوية. نناقش مفهوم المدرسة في القرن ٢١، سبل تفعيل مشاركة أولياء الأمور، بناء حوار تواصلي مثمر، وأخيراً التطوير المهني للمعلم والخطوات القادمة. جميع دراسات الحالة تم تحويلها إلى سياق عمان (الأردن).
+    </p>
+  </div>
+
+  <!-- ========== الوحدة 21: المدرسة في القرن 21 وأولياء الأمور ========== -->
+  <div class="section-title"><i class="fas fa-school"></i> الوحدة ٢١: المدرسة في القرن ٢١ وموقع أولياء الأمور</div>
+
+  <!-- دراسة حالة (47) استبانة التأمل الذاتي – نص الاستبانة مبسطة -->
+  <div class="study-block">
+    <h4><i class="fas fa-clipboard-question"></i> نشاط (٤٧) – استبانة تأمل ذاتي</h4>
+    <p>تأمل علاقتك بأولياء الأمور من خلال العبارات التالية. صنف إجابتك: (سهل جداً، سهل، صعب، صعب جداً).</p>
+    <div class="mini-table">
+      <table>
+        <tr><th>العبارة</th><th>تقديري</th></tr>
+        <tr><td>التواصل مع أولياء الأمور بشكل عام</td><td></td></tr>
+        <tr><td>معظم أولياء الأمور في مدرستي يتعاونون ويدعمون تعلم أبنائهم</td><td></td></tr>
+        <tr><td>عندما أدعو لحضور اجتماع، يحضر معظمهم</td><td></td></tr>
+        <tr><td>في الاجتماعات نناقش التحصيل والتكامل بين المدرسة والمنزل</td><td></td></tr>
+      </table>
+    </div>
+    <p>دوّن ملاحظاتك: هل أنت داعم إيجابي لمشاركة الأهل؟ أم أن لديك تحفظات؟</p>
+  </div>
+
+  <!-- دراسة حالة بلال – عمان (كانت غزة) -->
+  <div class="study-block">
+    <h4><i class="fas fa-video"></i> دراسة حالة (٤٩) – بلال: دعوة متجددة</h4>
+    <p><strong>بلال</strong> مدرّس لغة عربية في <strong>مدرسة الرشيد – عمان</strong>. في بداية العام، أعد بطاقة تعريفية عن كل طالب (الاسم، تاريخ الميلاد، مكان السكن، عمل الوالدين، رقم الهاتف، ترتيب الطالب في الأسرة). ناقش مع زملائه والمدير فكرة توجيه دعوة لأولياء الأمور لحضور لقاء تعريفي. استعار أقراصاً لأفلام وثائقية عن شخصيات ملهمة (د. تامبل، محمود درويش) ووزعها على الطلاب لمشاهدتها مع أسرهم. بعد أسبوعين، أرسل رسالة شكر ودعوة للقاء في مكتبة المدرسة. حضّر الطلاب لوحات ترحيبية وعبارات عن دور الأسرة: "الأم مدرسة إذا أعددتها أعددت شعباً طيب الأعراق". في اللقاء، تحدث عن أهمية الشراكة، وعرض نماذج لدور الأهل (سباك، تاجر، مهندس) وكيف يمكنهم التطوع في أنشطة المدرسة. تفاعل الأهل ووضعوا خطة للمشاركة.</p>
+    <div class="insight-box"><i class="fas fa-lightbulb"></i>  معرفة المعلّم الدقيقة بواقع الطلاب وأسرهم، واستخدام نماذج ملهمة، يبني جسوراً قوية مع أولياء الأمور ويحوّلهم إلى شركاء فاعلين.</div>
+  </div>
+
+  <!-- معوقات مشاركة أولياء الأمور (رسم مبسط) -->
+  <div class="card-grid">
+    <div class="card"><i class="fas fa-clock"></i> <strong>معوقات عند الأهل</strong> – انشغال بالعمل، ظروف اجتماعية، عدم معرفة كيفية المتابعة، شعور بالتردد أو الخوف من المدرسة.</div>
+    <div class="card"><i class="fas fa-chalkboard"></i> <strong>معوقات مدرسية</strong> – وقت اللقاء غير المناسب، مكان غير ملائم، نظرة سلبية من بعض المدرسين لدور الأهل.</div>
+  </div>
+
+  <!-- دراسة حالة (50) رنا ومشكلتان – عمان (كانت مخيم النصيرات) -->
+  <div class="study-block">
+    <h4><i class="fas fa-people"></i> دراسة حالة (٥٠) – رنا: حلّ مشكلتين باجتماع الأهل</h4>
+    <p><strong>رنا</strong> (مدرسة <strong>وادي السير – عمان</strong>) تدرّس الصف السابع. رصدت مشكلتين: تدني في مهارة التعبير الكتابي، وغياب عدد من الطالبات بسبب أعمال منزلية. أعدّت قائمة بالمهارات المطلوبة، وناقشت الأولويات مع المرشد التربوي. أرسلت استبانة للأهل لاستطلاع آرائهم واقتراحاتهم. ثم دعتهم للقاء، وشرحت المشكلتين بأسلوب موضوعي، واقترحت آليات للمتابعة المنزلية (تخصيص وقت للقراءة، تخفيف الأعباء المنزلية). تعاون الأهل، وتحسّنت المستويات خلال أسبوعين.</p>
+    <div class="insight-box"><i class="fas fa-lightbulb"></i>  تشخيص المشكلات وعرضها بشفافية، وإشراك الأهل في وضع الحلول، يسرع التحسن ويوفر وقت المعلّم.</div>
+  </div>
+
+  <hr>
+
+  <!-- ========== الوحدة 22: ترسيخ حوار تواصلي ========== -->
+  <div class="section-title"><i class="fas fa-comments"></i> الوحدة ٢٢: ترسيخ حوار تواصلي مع أولياء الأمور</div>
+
+  <!-- دراسة حالة (41) أسامة – سوريا (تبقى) ولكن أضفنا عمان أيضاً؟ لا، هي سوريا، نبقيها كما هي لأنها ليست غزة/فلسطين -->
+  <div class="study-block">
+    <h4><i class="fas fa-users"></i> دراسة حالة (٤١) – أسامة: تجارب ناجحة من الأهل</h4>
+    <p><strong>أسامة</strong> (مدرسة الكرمل – سوريا) لاحظ تميّز عدد من طلاب الصف الثامن في اللغة العربية. سأل المدرّس السابق فعلم أن لأولياء أمورهم دوراً كبيراً. استأذن المدير ودعا أولياء الأمور المتميزين للقاء مع أولياء أمور الصف الثامن. عرضوا تجاربهم: أحدهم يملك مكتبة ويسمح لابنه بالقراءة، وأم تخصص وقتاً لمناقشة كتب أو أفلام ثقافية مع أبنائها. تفاعل الحضور وتبادلوا الأرقام. بعد فترة، انحسرت مشكلات دراسية وسلوكية.</p>
+    <div class="insight-box"><i class="fas fa-lightbulb"></i>  التعلم من تجارب الأهل أنفسهم ونشرها بينهم أبلغ من نصائح المعلّم المنفرد.</div>
+  </div>
+
+  <!-- دراسة حالة (42) منير – عمان (كانت غزة) -->
+  <div class="study-block">
+    <h4><i class="fas fa-moon"></i> دراسة حالة (٤٢) – منير: سهر ربيع ومحاضرة الأخصائي</h4>
+    <p><strong>منير</strong> (مدرسة الفلاح – <strong>عمان</strong>) لاحظ أن أحد طلابه (<strong>ربيع</strong>) أصبح شارد الذهن، مشاركاته قلت، وظهرت هالات سوداء تحت عينيه. استشار زملاءه فأخبروه أنه يغفو في حصص أخرى. أدرك منير أن ربيع يدمن السهر. بدلاً من استدعاء والديه فقط، نسق مع المرشد ودعا أخصائياً نفسياً لعقد محاضرة لأهالي الصف جميعاً عن مرحلة المراهقة ومخاطر السهر والتواصل الإلكتروني. حضر الأهل والطلاب. بعد المحاضرة، قال ربيع: "لا سهر بعد اليوم". تحسّن أداؤه.</p>
+    <div class="insight-box"><i class="fas fa-lightbulb"></i>  معالجة مشكلة فردية بمدخل وقائي جماعي يرفع وعي جميع الأسر ويدعم الطلاب.</div>
+  </div>
+
+  <!-- نشاط (51) رصد المشكلات واقتراح الحلول -->
+  <div class="activity-block">
+    <strong>نشاط (٥١) – رصد وحلول</strong>
+    <p>دوّن مشكلتين رئيسيتين لاحظتهما لدى طلابك (تحصيلية، سلوكية، أو صحية). حلل أسبابهما المحتملة. ثم اقترح آليات للتواصل مع أولياء الأمور لحلها. حدد ما إذا كنت ستدعوهم بشكل فردي أو جماعي، وكيف ستتابع.</p>
+  </div>
+
+  <hr>
+
+  <!-- ========== الوحدتان 23+24: التطوير المهني والخطوات القادمة (وحدة مزدوجة) ========== -->
+  <div class="section-title"><i class="fas fa-chart-line"></i> الوحدتان ٢٣ و٢٤: التطوير المهني والخطوات القادمة</div>
+
+  <!-- مفهوم المهنية (بطاقات) -->
+  <div class="card-grid">
+    <div class="card"><i class="fas fa-briefcase"></i> <strong>المعلّم المهني</strong> – يجيد مادته وخصائص طلابه، يخطط بدقة، يستخدم طرائق نشطة، يقيّم باستمرار، ويتأمل ممارساته.</div>
+    <div class="card"><i class="fas fa-rotate"></i> <strong>التطوير المستمر</strong> – متابعة كل جديد في التربية واللغة العربية، التواصل مع الزملاء، حضور ورش، بناء ملف إنجاز (بورتفوليو).</div>
+    <div class="card"><i class="fas fa-hand-holding-heart"></i> <strong>المهنية والعلاقات</strong> – بناء شراكات مع الأهل والمجتمع المحلي، والعمل ضمن فريق المدرسة.</div>
+  </div>
+
+  <!-- دراسة حالة (43) نورا وغصون – لبنان (نبقها كما هي لأنها ليست فلسطين/غزة) -->
+  <div class="study-block">
+    <h4><i class="fas fa-people-arrows"></i> دراسة حالة (٤٣) – نورا وغصون: تبادل الخبرات</h4>
+    <p><strong>نورا</strong> انتقلت حديثاً إلى مدرسة في شمال لبنان. تواصلت مع زميلتها <strong>غصون</strong> التي درّست الصف الحادي عشر سابقاً. أخبرتها غصون أن الطلاب يعشقون العمل الجماعي، وأشارت إلى طالب اسمه أحمد يعاني من عزلة (توفيت والدته). صممت نورا درساً حول "القيم" باستخدام مجموعات: مجموعة تجمع أمثالاً وقِيَماً، مجموعة تبحث في قصص أدبية، ومجموعة تدرس القيم في المجتمع المعاصر. وضعت أحمد قائداً لإحدى المجموعات. تعاون الطلاب وقدموا عروضاً مبهرة. حضرت غصون وشعرتا بالفخر.</p>
+    <div class="insight-box"><i class="fas fa-lightbulb"></i>  الاستفادة من خبرات الزملاء ومعرفة الفروق الفردية يسهم في تصميم تعلم فعال وشامل.</div>
+  </div>
+
+  <!-- نشاط (54) – مراجعة ملف الإنجاز -->
+  <div class="activity-block">
+    <strong>نشاط (٥٤) – مراجعة حاجات التطوير المهني</strong>
+    <p>عد إلى صفحة "حاجات التطوير المهني" التي حددتها سابقاً. تأملها وأعد ترتيبها حسب الأهمية الآن. هل تغيرت أولوياتك؟ أضف بنوداً جديدة. ناقشها مع مشرفك أو زميل.</p>
+  </div>
+
+  <!-- دراسة حالة (44) إياد – عمان (كانت غزة) -->
+  <div class="study-block">
+    <h4><i class="fas fa-poll"></i> دراسة حالة (٤٤) – إياد: تغذية راجعة من الطلاب</h4>
+    <p><strong>إياد</strong> (مدرسة <strong>خالد بن الوليد – عمان</strong>) بعد تدريسه للممنوع من الصرف، أعد استبانة لطلابه عن الأنشطة والاستراتيجيات التي فضلوها. شملت أسئلة عن: العمل الجماعي، التمثيل، الأمثال الشعبية، التطبيقات النحوية. طلب منهم الإجابة بصراحة دون كتابة أسماء. أظهرت النتائج أن 65% لم يستفيدوا بشكل كافٍ من العمل الثنائي في هذا الدرس (لصعوبته). كما انتقد بعضهم شخصية "أبي ماهر" التي استضافها لأن أسلوبه كان جافاً. دوّن إياد ملاحظات للتطوير: "تبسيط الممنوع من الصرف بوسائل أخرى"، "الاستعانة بأشخاص أكثر قدرة على التواصل".</p>
+    <div class="insight-box"><i class="fas fa-lightbulb"></i>  التغذية الراجعة من الطلاب تكشف نقاط قوة وضعف قد لا يدركها المعلّم. تقبّل النقد بهدوء والاستفادة منه سمة المهني.</div>
+  </div>
+
+  <!-- نشاط (56) الأخير – تحديد الخطوات القادمة -->
+  <div class="activity-block">
+    <strong>نشاط (٥٦) – خطتي للتطوير المهني</strong>
+    <p>بعد إتمام المجمعات الستة، حدد:</p>
+    <ul style="list-style: none; padding-right: 1rem;">
+      <li>✓ الاستراتيجيات التي اكتسبتها وطبقتها بنجاح.</li>
+      <li>✓ الجوانب التي ما زلت ترغب في تطويرها (تحديداً).</li>
+      <li>✓ نوع المساعدة التي تحتاجها (دورات، توجيه، تعاون مع زملاء).</li>
+      <li>✓ الموارد التي ستستخدمها (كتب، شبكة الإنترنت، لقاءات مهنية).</li>
+    </ul>
+    <p>دوّن خطتك في ملف الإنجاز، وشاركها مع مدير المدرسة أو مشرفك.</p>
+  </div>
+
+  <!-- ملخص ختامي -->
+  <div class="insight-box">
+    <i class="fas fa-crown"></i>  أنهيت برنامج "تحويل ممارسات تعليم اللغة العربية". نأمل أن تكون قد طوّرت ممارساتك في: التوقعات، العمل الجماعي، الاحتفاء بالنجاح، القراءة الموسعة، النحو بالمعاجم، التعبير الوظيفي والإبداعي، التحليل الأدبي، التعليم الجامع، وشراكة أولياء الأمور. نذكرك بأن التطوير المهني رحلة مستمرة، وأنت الآن أكثر قدرة على قيادتها.
+  </div>
+
+  <hr>
+
+  <!-- خاتمة مع عبارة تحفيزية (بدون أي بيانات أونروا) -->
+  <div class="footer-note">
+    <i class="fas fa-feather"></i>  "الخير فيّ وفي أمتي بعلمي وعملي، وما زلت أتعلّم" – نتمنى لك مسيرة مهنية ناجحة، وتبقى المدرسة والأسرة شريكين في بناء الأجيال.
+  </div>
+
+  <!-- بصمة محايدة تماماً -->
+  <div style="text-align: center; margin-top: 2rem; color: #7f6eb0; border-top: 1px solid #5b4890; padding-top: 1.5rem;">
+    <i class="fas fa-rainbow"></i>  منصة شريك التعلّم – عمان – جميع المواد قابلة للتطوير المهني.
+  </div>
+
+</div> <!-- platform -->
+
+</body>
+</html>
